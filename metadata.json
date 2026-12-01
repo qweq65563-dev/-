@@ -1,0 +1,6 @@
+{
+  "name": "CARDNEWS AI",
+  "description": "AI 기반 전문 카드뉴스 디자인 편집 및 SNS 콘텐츠 제작 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
